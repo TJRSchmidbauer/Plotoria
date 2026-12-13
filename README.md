@@ -2,11 +2,17 @@
 
 **Graphen für Arbeitsblätter und Prüfungen: maßstabsgetreu, druckfertig, auch offline.**
 
-[**Plotoria im Browser öffnen**](https://tjrschmidbauer.github.io/Plotoria/) · [Bedienungsanleitung](ANLEITUNG.md) · [Änderungsprotokoll](CHANGELOG.md) · [Impressum](https://schmidbauer.io/impressum/) · [Datenschutz](https://schmidbauer.io/datenschutz/)
+[**Plotoria im Browser öffnen**](https://tjrschmidbauer.github.io/Plotoria/) · [Bedienungsanleitung](ANLEITUNG.md) · [Lehrerhandreichung (PDF)](docs/lehrerhandreichung-design.pdf) · [Änderungsprotokoll](CHANGELOG.md) · [Impressum](https://schmidbauer.io/impressum/) · [Datenschutz](https://schmidbauer.io/datenschutz/)
 
 ![Plotoria mit zwei Funktionsgraphen, einem Punkt, der Funktionsliste und der Werkzeugkapsel](docs/images/graph.png)
 
 Plotoria ist ein Funktionsplotter für Schule und Unterricht. Lehrkräfte erstellen damit Graphen, bearbeiten sie (Beschriftungen, Punkte, Pfeile, Definitionsbereiche, Lückentabellen) und exportieren sie in exakter Größe für Word, LaTeX oder den Druck. Plotoria läuft im Browser, ohne Anmeldung und ohne Server.
+
+## Für Lehrkräfte
+
+* [**Lehrerhandreichung als PDF**](docs/lehrerhandreichung-design.pdf): gestaltete Fassung mit Schnellstart, Bedienung, Export im Maßstab, Einsatz nach Jahrgangsstufe, Stundenentwürfen und Checkliste.
+* [Lehrerhandreichung als Markdown](docs/lehrerhandreichung.md): derselbe Text zum Lesen auf GitHub und zum Weiterverwenden.
+* [Bedienungsanleitung](ANLEITUNG.md): die kurze Anleitung zum Nachschlagen.
 
 ## Auf einen Blick
 
