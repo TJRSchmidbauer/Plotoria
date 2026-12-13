@@ -2,7 +2,7 @@
 
 **Graphen für Arbeitsblätter und Prüfungen: maßstabsgetreu, druckfertig, auch offline.**
 
-[**Plotoria im Browser öffnen**](https://tjrschmidbauer.github.io/Plotoria/) · [Bedienungsanleitung](ANLEITUNG.md) · [Änderungsprotokoll](CHANGELOG.md) · [Impressum](https://schmidbauer.io/impressum/) · [Datenschutz](https://schmidbauer.io/datenschutz/)
+[**Plotoria im Browser öffnen**](https://tjrschmidbauer.github.io/Plotoria/) · [Bedienungsanleitung](ANLEITUNG.md) · [Lehrerhandreichung (PDF)](docs/lehrerhandreichung-design.pdf) · [Änderungsprotokoll](CHANGELOG.md) · [Impressum](https://schmidbauer.io/impressum/) · [Datenschutz](https://schmidbauer.io/datenschutz/)
 
 ![Plotoria mit zwei Funktionsgraphen, einem Punkt, der Funktionsliste und der Werkzeugkapsel](docs/images/graph.png)
 
