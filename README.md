@@ -8,6 +8,12 @@
 
 Plotoria ist ein Funktionsplotter für Schule und Unterricht. Lehrkräfte erstellen damit Graphen, bearbeiten sie (Beschriftungen, Punkte, Pfeile, Definitionsbereiche, Lückentabellen) und exportieren sie in exakter Größe für Word, LaTeX oder den Druck. Plotoria läuft im Browser, ohne Anmeldung und ohne Server.
 
+## Für Lehrkräfte
+
+* [**Lehrerhandreichung als PDF**](docs/lehrerhandreichung-design.pdf): gestaltete Fassung mit Schnellstart, Bedienung, Export im Maßstab, Einsatz nach Jahrgangsstufe, Stundenentwürfen und Checkliste.
+* [Lehrerhandreichung als Markdown](docs/lehrerhandreichung.md): derselbe Text zum Lesen auf GitHub und zum Weiterverwenden.
+* [Bedienungsanleitung](ANLEITUNG.md): die kurze Anleitung zum Nachschlagen.
+
 ## Auf einen Blick
 
 | Bereich | Was Plotoria kann |
