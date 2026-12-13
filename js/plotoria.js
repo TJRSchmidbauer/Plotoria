@@ -141,7 +141,7 @@
         if (e.key === 'Enter') { e.preventDefault(); this.addFunc(); }
         if (e.key === 'Escape') { E.inp.value = ''; this._showInputState(); }
       });
-      E.inp.addEventListener('input', () => { clearTimeout(this._pt); this._pt = setTimeout(() => this._showInputState(), 120); });
+      E.inp.addEventListener('input', () => { clearTimeout(this._inputTimer); this._inputTimer = setTimeout(() => this._showInputState(), 120); });
 
       // Werkzeuge
       this.segmented(E.toolSeg, (v) => this.setTool(v), 'tool');

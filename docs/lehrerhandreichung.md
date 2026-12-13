@@ -473,7 +473,7 @@ Die folgenden Punkte stützen sich auf bekannte Befunde der Mathematikdidaktik u
 | **Ohne Internet nicht verfügbar** | Der Offline-Modus braucht einmal Internet und die Zustimmung „Speichern erlauben“ beim Start. Er funktioniert nur über http oder https, nicht beim Öffnen der Datei aus dem Ordner. Vor der Stunde einmal im Flugmodus testen. |
 | **Alter Stand trotz Update** | Der Offline-Cache wird beim Update ersetzt, braucht aber einen Neustart. Tab schließen, neu öffnen (bei Bedarf zweimal). Sonst in den Browser-Einstellungen die Websitedaten für die Adresse löschen. Vorher Projekte als Datei sichern. |
 | **Arbeitsstand weg nach dem Schließen** | Ohne „Speichern erlauben“ wird nichts gespeichert. Mit `Strg + S` als `.plotoria`-Datei sichern. Safari kann Websitedaten nach längerer Nichtnutzung löschen. |
-| **Graph-Generator öffnet sich nicht (3.1)** | Bekannter Fehler in Version 3.1: Wurde vorher etwas in die Eingabezeile getippt, bricht das Ergebnisfenster des Generators ab. Behelf: Seite neu laden und den Generator öffnen, bevor etwas eingegeben wird. Die Übernahme in die Zeichnung danach funktioniert normal. |
+| **Graph-Generator zeigt kein Ergebnis** | Betraf Stände bis Version 3.1.4: Wurde vorher etwas in die Eingabezeile getippt, brach das Ergebnisfenster des Generators ab. Seit 3.1.5 behoben. Zeigt eine installierte App oder ein Offline-Stand das Problem noch, siehe „Alter Stand trotz Update“. |
 | **Kopieren ins Word funktioniert nicht** | Der Browser braucht Erlaubnis für die Zwischenablage (nur bei sicherer Verbindung). Dann stattdessen **PNG** sichern und einfügen. |
 | **Zentimeter stimmen im Ausdruck nicht** | Im Druckdialog Skalierung **100 %** wählen, nicht „An Seite anpassen“. Mit dem Lineal gegenprüfen. |
 | **Kurvendiskussion unvollständig** | Der Bereich ist numerisch und begrenzt. Bereich und „Ränder als ±∞“ anpassen und das Ergebnis vor dem Austeilen prüfen. |
@@ -520,7 +520,6 @@ Die Handreichung wurde aus Bedienungsanleitung, Quelltext und einem Durchlauf de
 - **Jahrgangsstufen 5 bis 7** sind nicht Teil der Bibliothek, ebenso wenig Inhalte über Jahrgangsstufe 13 hinaus.
 - **Geometrie, Vektorgeometrie und Kegelschnitte:** Plotoria zeichnet Graphen von Funktionen, keine geometrischen Konstruktionen.
 - **Barrierearm:** Hell- und Dunkelmodus, Touch und Tastatur sind vorhanden. Eine Erprobung mit Screenreader oder mit betroffenen Schülerinnen und Schülern gab es nicht.
-- **Bekannter Fehler** im Graph-Generator (Kapitel 15), noch nicht behoben.
 
 ### Noch nicht abgenommen
 
